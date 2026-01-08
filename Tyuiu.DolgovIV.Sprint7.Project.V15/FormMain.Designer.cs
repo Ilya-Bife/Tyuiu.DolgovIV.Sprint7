@@ -18,12 +18,12 @@
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea3 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend3 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series3 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea4 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend4 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series4 = new System.Windows.Forms.DataVisualization.Charting.Series();
             tabControlMain = new TabControl();
             tabPageContracts = new TabPage();
             splitContainerContracts = new SplitContainer();
@@ -37,7 +37,6 @@
             buttonAddFileContracts = new Button();
             buttonSaveFileContracts = new Button();
             groupBoxContractsEdit = new GroupBox();
-            buttonRefreshContracts = new Button();
             buttonEditRowContracts = new Button();
             buttonDelRowContracts = new Button();
             buttonAddRowContracts = new Button();
@@ -53,7 +52,6 @@
             buttonAddFileStaff = new Button();
             buttonSaveFileStaff = new Button();
             groupBoxStaffEdit = new GroupBox();
-            buttonRefreshStaff = new Button();
             buttonEditRowStaff = new Button();
             buttonDelRowStaff = new Button();
             buttonAddRowStaff = new Button();
@@ -190,7 +188,7 @@
             panelContractsTools.Controls.Add(groupBoxContractsSearch);
             panelContractsTools.Controls.Add(groupBoxContractsFile);
             panelContractsTools.Controls.Add(groupBoxContractsEdit);
-            panelContractsTools.Location = new Point(0, -7);
+            panelContractsTools.Location = new Point(0, -8);
             panelContractsTools.Margin = new Padding(4, 3, 4, 3);
             panelContractsTools.Name = "panelContractsTools";
             panelContractsTools.Size = new Size(1132, 146);
@@ -279,7 +277,6 @@
             // 
             // groupBoxContractsEdit
             // 
-            groupBoxContractsEdit.Controls.Add(buttonRefreshContracts);
             groupBoxContractsEdit.Controls.Add(buttonEditRowContracts);
             groupBoxContractsEdit.Controls.Add(buttonDelRowContracts);
             groupBoxContractsEdit.Controls.Add(buttonAddRowContracts);
@@ -292,26 +289,13 @@
             groupBoxContractsEdit.TabStop = false;
             groupBoxContractsEdit.Text = "Редактирование данных";
             // 
-            // buttonRefreshContracts
-            // 
-            buttonRefreshContracts.Enabled = false;
-            buttonRefreshContracts.Location = new Point(271, 29);
-            buttonRefreshContracts.Margin = new Padding(4, 3, 4, 3);
-            buttonRefreshContracts.Name = "buttonRefreshContracts";
-            buttonRefreshContracts.Size = new Size(94, 34);
-            buttonRefreshContracts.TabIndex = 3;
-            buttonRefreshContracts.Text = "Обновить";
-            toolTipMain.SetToolTip(buttonRefreshContracts, "Обновить данные");
-            buttonRefreshContracts.UseVisualStyleBackColor = true;
-            buttonRefreshContracts.Click += buttonRefreshContracts_Click;
-            // 
             // buttonEditRowContracts
             // 
             buttonEditRowContracts.Enabled = false;
-            buttonEditRowContracts.Location = new Point(162, 29);
+            buttonEditRowContracts.Location = new Point(238, 29);
             buttonEditRowContracts.Margin = new Padding(4, 3, 4, 3);
             buttonEditRowContracts.Name = "buttonEditRowContracts";
-            buttonEditRowContracts.Size = new Size(101, 34);
+            buttonEditRowContracts.Size = new Size(127, 34);
             buttonEditRowContracts.TabIndex = 2;
             buttonEditRowContracts.Text = "Редактировать";
             toolTipMain.SetToolTip(buttonEditRowContracts, "Включить режим редактирования");
@@ -321,10 +305,10 @@
             // buttonDelRowContracts
             // 
             buttonDelRowContracts.Enabled = false;
-            buttonDelRowContracts.Location = new Point(84, 29);
+            buttonDelRowContracts.Location = new Point(123, 29);
             buttonDelRowContracts.Margin = new Padding(4, 3, 4, 3);
             buttonDelRowContracts.Name = "buttonDelRowContracts";
-            buttonDelRowContracts.Size = new Size(70, 34);
+            buttonDelRowContracts.Size = new Size(84, 34);
             buttonDelRowContracts.TabIndex = 1;
             buttonDelRowContracts.Text = "Удалить";
             toolTipMain.SetToolTip(buttonDelRowContracts, "Удалить строку");
@@ -334,10 +318,10 @@
             // buttonAddRowContracts
             // 
             buttonAddRowContracts.Enabled = false;
-            buttonAddRowContracts.Location = new Point(6, 29);
+            buttonAddRowContracts.Location = new Point(8, 29);
             buttonAddRowContracts.Margin = new Padding(4, 3, 4, 3);
             buttonAddRowContracts.Name = "buttonAddRowContracts";
-            buttonAddRowContracts.Size = new Size(70, 34);
+            buttonAddRowContracts.Size = new Size(84, 34);
             buttonAddRowContracts.TabIndex = 0;
             buttonAddRowContracts.Text = "Добавить";
             toolTipMain.SetToolTip(buttonAddRowContracts, "Добавить пустую строку");
@@ -480,7 +464,6 @@
             // 
             // groupBoxStaffEdit
             // 
-            groupBoxStaffEdit.Controls.Add(buttonRefreshStaff);
             groupBoxStaffEdit.Controls.Add(buttonEditRowStaff);
             groupBoxStaffEdit.Controls.Add(buttonDelRowStaff);
             groupBoxStaffEdit.Controls.Add(buttonAddRowStaff);
@@ -493,26 +476,13 @@
             groupBoxStaffEdit.TabStop = false;
             groupBoxStaffEdit.Text = "Редактирование данных";
             // 
-            // buttonRefreshStaff
-            // 
-            buttonRefreshStaff.Enabled = false;
-            buttonRefreshStaff.Location = new Point(271, 29);
-            buttonRefreshStaff.Margin = new Padding(4, 3, 4, 3);
-            buttonRefreshStaff.Name = "buttonRefreshStaff";
-            buttonRefreshStaff.Size = new Size(94, 34);
-            buttonRefreshStaff.TabIndex = 3;
-            buttonRefreshStaff.Text = "Обновить";
-            toolTipMain.SetToolTip(buttonRefreshStaff, "Обновить данные");
-            buttonRefreshStaff.UseVisualStyleBackColor = true;
-            buttonRefreshStaff.Click += buttonRefreshStaff_Click;
-            // 
             // buttonEditRowStaff
             // 
             buttonEditRowStaff.Enabled = false;
-            buttonEditRowStaff.Location = new Point(162, 29);
+            buttonEditRowStaff.Location = new Point(238, 29);
             buttonEditRowStaff.Margin = new Padding(4, 3, 4, 3);
             buttonEditRowStaff.Name = "buttonEditRowStaff";
-            buttonEditRowStaff.Size = new Size(101, 34);
+            buttonEditRowStaff.Size = new Size(127, 34);
             buttonEditRowStaff.TabIndex = 2;
             buttonEditRowStaff.Text = "Редактировать";
             toolTipMain.SetToolTip(buttonEditRowStaff, "Включить режим редактирования");
@@ -522,10 +492,10 @@
             // buttonDelRowStaff
             // 
             buttonDelRowStaff.Enabled = false;
-            buttonDelRowStaff.Location = new Point(84, 29);
+            buttonDelRowStaff.Location = new Point(123, 29);
             buttonDelRowStaff.Margin = new Padding(4, 3, 4, 3);
             buttonDelRowStaff.Name = "buttonDelRowStaff";
-            buttonDelRowStaff.Size = new Size(70, 34);
+            buttonDelRowStaff.Size = new Size(84, 34);
             buttonDelRowStaff.TabIndex = 1;
             buttonDelRowStaff.Text = "Удалить";
             toolTipMain.SetToolTip(buttonDelRowStaff, "Удалить строку");
@@ -535,10 +505,10 @@
             // buttonAddRowStaff
             // 
             buttonAddRowStaff.Enabled = false;
-            buttonAddRowStaff.Location = new Point(6, 29);
+            buttonAddRowStaff.Location = new Point(8, 29);
             buttonAddRowStaff.Margin = new Padding(4, 3, 4, 3);
             buttonAddRowStaff.Name = "buttonAddRowStaff";
-            buttonAddRowStaff.Size = new Size(70, 34);
+            buttonAddRowStaff.Size = new Size(84, 34);
             buttonAddRowStaff.TabIndex = 0;
             buttonAddRowStaff.Text = "Добавить";
             toolTipMain.SetToolTip(buttonAddRowStaff, "Добавить строку");
@@ -737,35 +707,35 @@
             // chartSalary
             // 
             chartSalary.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            chartArea1.Name = "ChartArea1";
-            chartSalary.ChartAreas.Add(chartArea1);
-            legend1.Name = "Legend1";
-            chartSalary.Legends.Add(legend1);
+            chartArea3.Name = "ChartArea1";
+            chartSalary.ChartAreas.Add(chartArea3);
+            legend3.Name = "Legend1";
+            chartSalary.Legends.Add(legend3);
             chartSalary.Location = new Point(4, 324);
             chartSalary.Margin = new Padding(4, 3, 4, 3);
             chartSalary.Name = "chartSalary";
-            series1.ChartArea = "ChartArea1";
-            series1.Legend = "Legend1";
-            series1.Name = "Должность";
-            chartSalary.Series.Add(series1);
+            series3.ChartArea = "ChartArea1";
+            series3.Legend = "Legend1";
+            series3.Name = "Должность";
+            chartSalary.Series.Add(series3);
             chartSalary.Size = new Size(744, 288);
             chartSalary.TabIndex = 2;
             chartSalary.Text = "chart1";
             // 
             // chartContractTypes
             // 
-            chartArea2.Name = "ChartArea1";
-            chartContractTypes.ChartAreas.Add(chartArea2);
+            chartArea4.Name = "ChartArea1";
+            chartContractTypes.ChartAreas.Add(chartArea4);
             chartContractTypes.Dock = DockStyle.Top;
-            legend2.Name = "Legend1";
-            chartContractTypes.Legends.Add(legend2);
+            legend4.Name = "Legend1";
+            chartContractTypes.Legends.Add(legend4);
             chartContractTypes.Location = new Point(4, 19);
             chartContractTypes.Margin = new Padding(4, 3, 4, 3);
             chartContractTypes.Name = "chartContractTypes";
-            series2.ChartArea = "ChartArea1";
-            series2.Legend = "Legend1";
-            series2.Name = "Вид договора";
-            chartContractTypes.Series.Add(series2);
+            series4.ChartArea = "ChartArea1";
+            series4.Legend = "Legend1";
+            series4.Name = "Вид договора";
+            chartContractTypes.Series.Add(series4);
             chartContractTypes.Size = new Size(744, 288);
             chartContractTypes.TabIndex = 0;
             chartContractTypes.Text = "chart1";
@@ -951,7 +921,6 @@
         private System.Windows.Forms.Button buttonAddFileContracts;
         private System.Windows.Forms.Button buttonSaveFileContracts;
         private System.Windows.Forms.GroupBox groupBoxContractsEdit;
-        private System.Windows.Forms.Button buttonRefreshContracts;
         private System.Windows.Forms.Button buttonEditRowContracts;
         private System.Windows.Forms.Button buttonDelRowContracts;
         private System.Windows.Forms.Button buttonAddRowContracts;
@@ -968,7 +937,6 @@
         private System.Windows.Forms.Button buttonAddFileStaff;
         private System.Windows.Forms.Button buttonSaveFileStaff;
         private System.Windows.Forms.GroupBox groupBoxStaffEdit;
-        private System.Windows.Forms.Button buttonRefreshStaff;
         private System.Windows.Forms.Button buttonEditRowStaff;
         private System.Windows.Forms.Button buttonDelRowStaff;
         private System.Windows.Forms.Button buttonAddRowStaff;

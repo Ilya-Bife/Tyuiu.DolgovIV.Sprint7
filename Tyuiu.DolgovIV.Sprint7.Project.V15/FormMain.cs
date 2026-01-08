@@ -619,22 +619,6 @@ namespace Tyuiu.DolgovIV.Sprint7.Project.V15
             }
         }
 
-        private void buttonRefreshContracts_Click(object sender, EventArgs e)
-        {
-            if (!string.IsNullOrEmpty(openFilePathContracts))
-            {
-                buttonAddFileContracts_Click(sender, e);
-            }
-        }
-
-        private void buttonRefreshStaff_Click(object sender, EventArgs e)
-        {
-            if (!string.IsNullOrEmpty(openFilePathStaff))
-            {
-                buttonAddFileStaff_Click(sender, e);
-            }
-        }
-
         private void dataGridViewContracts_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 
